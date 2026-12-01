@@ -33,9 +33,12 @@ After that it opens normally. Repeat steps 2–3 after installing a new version.
     only that part and remove everything else, ⇧-click / ⇧⌥-click to grow or shrink a selection
   - **Lasso**: drag around an area to remove it, ⌥-drag to bring removed parts back, ⌘-drag to keep
     only the inside
+  - **Colour**: click a colour to remove it everywhere it touches, ideal for logos and plain
+    backgrounds (with a tolerance setting)
   - **Erase** and **Restore** brushes with an optional soft edge
 - **Crop** with aspect ratio presets or exact pixel values, applied when saving
-- Zoom up to 3200% for detailed edits; show removed areas faintly; choose the editor background
+- Zoom up to 3200% for detailed edits; hold **O** to compare with the original; show removed areas
+  faintly; choose the editor background
   (checkerboard, white, black, lime green or any colour)
 - Save as a PNG with a transparent background (⌘S) or copy the result (⇧⌘C)
 - **Help → Background Remover AI Help** (⌘?) explains every tool and shortcut
