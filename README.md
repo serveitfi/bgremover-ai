@@ -40,7 +40,10 @@ After that it opens normally. Repeat steps 2–3 after installing a new version.
 - Zoom up to 3200% for detailed edits; hold **O** to compare with the original; show removed areas
   faintly; choose the editor background
   (checkerboard, white, black, lime green or any colour)
-- Save as a PNG with a transparent background (⌘S) or copy the result (⇧⌘C)
+- Open by dropping an image on the window, ⌘O, or pasting a screenshot or copied image (⌘V)
+- Save as PNG, HEIC or TIFF with a transparent background, or as JPEG with a white or chosen
+  background colour (⌘S), copy the result (⌘C), or drag it from the
+  toolbar thumbnail straight into Finder, Mail, Keynote or a chat
 - **Help → Background Remover AI Help** (⌘?) explains every tool and shortcut
 
 ## Updates
